@@ -1,0 +1,32 @@
+{
+  "manifestVersion": 2,
+  "id": "systemverilog",
+  "name": "SystemVerilog",
+  "version": "1.0.0",
+  "description": "SystemVerilog, Verilog, and UVM syntax highlighting and language configuration for Orca.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "capabilities": [],
+  "contributes": {
+    "syntaxes": [
+      {
+        "id": "systemverilog",
+        "title": "SystemVerilog",
+        "scopeName": "source.systemverilog",
+        "path": "syntaxes/systemverilog.tmLanguage.json",
+        "configuration": "syntaxes/language-configuration.json",
+        "extensions": [
+          ".sv",
+          ".svh",
+          ".svp",
+          ".v",
+          ".vh"
+        ]
+      }
+    ]
+  },
+  "license": "MIT",
+  "repository": "https://github.com/EDATECHPAPA/orca-systemverilog"
+}
